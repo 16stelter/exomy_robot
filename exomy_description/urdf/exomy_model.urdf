@@ -1104,7 +1104,7 @@
       joint="pupil_left_joint"/>
   </joint>
   <link
-    name="camera">
+    name="camera_link">
     <inertial>
       <origin
         xyz="0.0 0.0 0.0"
@@ -1150,7 +1150,7 @@
     <parent
       link="head_link" />
     <child
-      link="camera" />
+      link="camera_link" />
     <axis
       xyz="0 0 0" />
   </joint>
@@ -1457,7 +1457,7 @@
     <material>Gazebo/Gold</material>
   </gazebo>
 
-  <gazebo reference="camera">
+  <gazebo reference="camera_link">
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <material>Gazebo/FlatBlack</material>
